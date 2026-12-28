@@ -6,6 +6,7 @@
 - 라이브: https://haimbria-site.vercel.app
 - 저장소: https://github.com/jaenam1212/haimbria-site
 - 호스팅: Vercel (정적 사이트 · 빌드 명령 없음 · 출력 디렉터리 `.`)
+- 배포 방식: `main` 브랜치에 푸시하면 Vercel Production에 자동 배포 (2026-12-28 최초 배포 · `48dfe5f` 후 Ready 확인)
 
 ## 구성
 
@@ -18,6 +19,7 @@
 | `assets/ingredients-still.png` | 원료 소개 연출 이미지 |
 | `assets/routine-lifestyle.png` | 브랜드 스토리 연출 이미지 |
 | `vercel.json` | 캐시·보안 헤더 |
+| `robots.txt` · `sitemap.xml` | 검색 크롤링 안내 |
 
 ## 표기 원칙
 
