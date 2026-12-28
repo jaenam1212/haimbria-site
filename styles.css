@@ -442,12 +442,13 @@ section { scroll-margin-top: calc(var(--header-h) + 8px); }
 }
 .hero-seal strong {
   font-family: var(--serif-en);
-  font-size: 17px;
+  font-size: 13px;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.09em;
   color: var(--gold-soft);
   line-height: 1.1;
-  margin-bottom: 2px;
+  margin-bottom: 3px;
+  white-space: nowrap;
 }
 
 /* ---------- 신뢰 스트립 ---------- */
@@ -1236,8 +1237,8 @@ section { scroll-margin-top: calc(var(--header-h) + 8px); }
   .mobile-cta { display: flex; }
   body { padding-bottom: 76px; }
   .hero-grid { padding-block: 36px 52px; }
-  .hero-seal { width: 84px; height: 84px; font-size: 9px; top: -14px; left: -8px; }
-  .hero-seal strong { font-size: 14px; }
+  .hero-seal { width: 84px; height: 84px; font-size: 8.5px; top: -14px; left: -8px; }
+  .hero-seal strong { font-size: 11px; letter-spacing: 0.08em; }
   .hero-visual::before { inset: 12px -10px -12px 10px; }
   .ingredient-cards { grid-template-columns: 1fr; }
   .info-side { grid-template-columns: 1fr; }
