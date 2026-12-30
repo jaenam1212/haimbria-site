@@ -108,3 +108,9 @@
 @media(max-width:1100px) and (min-width:801px){.trust-haccp .haccp-mark{width:30px;height:30px}}
 @media(max-width:800px){.trust-haccp .haccp-mark{width:31px;height:31px}}
 @media(max-width:370px){.trust-haccp .haccp-mark{width:25px;height:25px}}
+
+/* Original user-supplied HAIMBRIA emblem and full logo lockup. */
+.brandmark .brand-symbol{display:block;flex:none;width:42px;height:42px;object-fit:contain;mix-blend-mode:multiply}
+.footer-logo{display:inline-block;vertical-align:top;max-width:100%}
+.footer-logo img{display:block;width:178px;height:auto;mix-blend-mode:multiply}
+@media(max-width:800px){.brandmark .brand-symbol{width:36px;height:36px}.footer-logo img{width:165px}}
