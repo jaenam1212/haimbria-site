@@ -79,3 +79,26 @@
   .ingredient-group-heading{align-items:flex-start}
   .ingredient-extra .ingredient-card{grid-template-columns:34% minmax(0,1fr)}
 }
+
+/* Compact brand-trust strip; descriptive icons, not certification logos. */
+.hero-trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-self:stretch;max-width:480px;margin:20px 0 2px;padding:13px 0;border-top:1px solid #d8d2c1;border-bottom:1px solid #d8d2c1}
+.trust-item{display:flex;align-items:center;gap:8px;padding:0 10px;border-right:1px solid #d8d2c1;min-width:0}
+.trust-item:first-child{padding-left:0}
+.trust-item:last-child{padding-right:0;border:0}
+.trust-item svg{width:25px;height:25px;color:#8a7548;flex:none}
+.trust-item strong,.trust-item small{display:block;line-height:1.55;white-space:nowrap}
+.trust-item strong{font-size:14px;font-weight:700;color:var(--forest);letter-spacing:-.035em}
+.trust-item small{font-size:10px;color:var(--muted);letter-spacing:-.025em}
+.hero-description strong{color:var(--forest);font-weight:700}
+.probiotic-feature{border-color:#98b1bc;background:#f7faf8}
+.probiotic-visual{position:relative;overflow:hidden}
+.probiotic-visual img{display:block;width:100%;aspect-ratio:2.5;object-fit:cover}
+.probiotic-visual-label{position:absolute;left:12px;bottom:10px;color:#fff;font:600 9px/1.4 var(--latin);letter-spacing:.1em;padding:4px 8px;background:#153b51d9}
+.probiotic-feature .ingredient-kicker{color:#385c70!important}
+.probiotic-feature h4,.probiotic-feature .ingredient-card-body strong{color:#234e64}
+.probiotic-feature .probiotic-highlight{display:flex;align-items:baseline;gap:9px;margin-top:11px;padding:8px 10px;border-left:2px solid #517e97;background:#e4eef1;color:#234e64}
+.probiotic-highlight>span:first-child{font:700 19px/1.25 var(--latin);letter-spacing:-.035em}
+.probiotic-highlight>span:last-child{font-size:11px;font-weight:600}
+@media(max-width:1100px) and (min-width:801px){.trust-item{gap:5px;padding-inline:6px}.trust-item svg{width:21px;height:21px}.trust-item strong{font-size:13px}.trust-item small{font-size:9px}}
+@media(max-width:800px){.hero-trust{margin-top:16px;padding:10px 0}.trust-item{gap:6px;padding-inline:7px}.trust-item svg{width:21px;height:21px}.trust-item strong{font-size:13px}.trust-item small{font-size:9px}}
+@media(max-width:370px){.trust-item{gap:4px;padding-inline:5px}.trust-item svg{width:18px;height:18px}.trust-item small{font-size:8px}}
