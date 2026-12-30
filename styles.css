@@ -102,3 +102,9 @@
 @media(max-width:1100px) and (min-width:801px){.trust-item{gap:5px;padding-inline:6px}.trust-item svg{width:21px;height:21px}.trust-item strong{font-size:13px}.trust-item small{font-size:9px}}
 @media(max-width:800px){.hero-trust{margin-top:16px;padding:10px 0}.trust-item{gap:6px;padding-inline:7px}.trust-item svg{width:21px;height:21px}.trust-item strong{font-size:13px}.trust-item small{font-size:9px}}
 @media(max-width:370px){.trust-item{gap:4px;padding-inline:5px}.trust-item svg{width:18px;height:18px}.trust-item small{font-size:8px}}
+
+/* Official HACCP mark retained in original colors and proportions. */
+.trust-haccp .haccp-mark{width:40px;height:40px;object-fit:contain;flex:none;display:block}
+@media(max-width:1100px) and (min-width:801px){.trust-haccp .haccp-mark{width:30px;height:30px}}
+@media(max-width:800px){.trust-haccp .haccp-mark{width:31px;height:31px}}
+@media(max-width:370px){.trust-haccp .haccp-mark{width:25px;height:25px}}
