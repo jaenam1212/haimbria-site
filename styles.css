@@ -27,7 +27,7 @@
 .package-kicker{top:24px}.package-data{bottom:44px;font-size:12px;letter-spacing:.08em}
 .package-orbit{width:80%;aspect-ratio:1;border:1px solid #fff9d8;border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 35px #fff5cd30,0 0 0 80px #fff5cd20;z-index:-1}
 .package-watermark{position:absolute;font:500 clamp(100px,13vw,205px)/1 var(--serif);letter-spacing:-.065em;opacity:.10;color:#725918;top:49%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:-1}
-.package-stage{position:relative;width:min(51%,295px);margin:35px auto 44px;filter:drop-shadow(13px 30px 19px #4b371c56);z-index:2}
+.package-stage{position:relative;width:min(51%,295px);margin:35px auto;filter:drop-shadow(13px 30px 19px #4b371c56);z-index:2}
 .package-image{display:block;width:100%;height:auto;overflow:visible}
 .hero-photo.package-visual figcaption{bottom:10px;right:12px;font-size:10px;background:transparent;color:#52533c}
 .usage-card p{color:#d3d9cd;font-size:13px;margin-top:12px}
@@ -39,7 +39,7 @@
 .quality-grid h3{font-size:22px;color:var(--forest);letter-spacing:-.05em;margin:10px 0}
 .quality-grid p{font-size:13px;color:var(--muted);line-height:1.8}
 @media(max-width:1100px){.hero-photo.package-visual{min-height:520px}.hero h1.product-title{font-size:clamp(48px,6.1vw,74px)}}
-@media(max-width:800px){.hero{grid-template-columns:1fr;gap:22px}.hero h1.product-title{font-size:clamp(48px,10vw,70px);margin:20px 0 17px}.hero-description{font-size:14px;max-width:340px}.brandmark{font-size:17px}.hero-photo.package-visual{min-height:0;aspect-ratio:1}.package-stage{width:45%;max-width:248px;margin:24px auto 42px}.package-kicker{top:16px;left:16px;right:16px;font-size:9px}.package-data{bottom:33px;left:16px;right:16px;font-size:10px}.hero-photo.package-visual figcaption{bottom:7px;font-size:9px}.quality-grid{grid-template-columns:1fr}.quality-grid article,.quality-grid article:first-child{padding:20px 0;border-right:0;border-bottom:1px solid var(--line)}.quality-grid article:last-child{border-bottom:0}.quality-grid h3{font-size:19px}.quality{padding-top:52px;padding-bottom:52px}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:22px}.hero h1.product-title{font-size:clamp(48px,10vw,70px);margin:20px 0 17px}.hero-description{font-size:14px;max-width:340px}.brandmark{font-size:17px}.hero-photo.package-visual{min-height:0;aspect-ratio:1}.package-stage{width:45%;max-width:248px;margin:24px auto}.package-kicker{top:16px;left:16px;right:16px;font-size:9px}.package-data{bottom:33px;left:16px;right:16px;font-size:10px}.hero-photo.package-visual figcaption{bottom:7px;font-size:9px}.quality-grid{grid-template-columns:1fr}.quality-grid article,.quality-grid article:first-child{padding:20px 0;border-right:0;border-bottom:1px solid var(--line)}.quality-grid article:last-child{border-bottom:0}.quality-grid h3{font-size:19px}.quality{padding-top:52px;padding-bottom:52px}}
 @media(max-width:370px){.hero h1.product-title{font-size:43px}.package-stage{width:45%}.package-kicker{font-size:8px}}
 
 /* Source-listing ingredient photographs, grouped by role. */
